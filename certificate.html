@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Certificate</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="certificate">
+<h1>Certificate of Achievement</h1>
+
+<p>This is to certify that</p>
+<h2 id="cname"></h2>
+
+<p>has successfully completed the</p>
+<h3>APTiora Aptitude Test</h3>
+
+<p id="cscore"></p>
+
+</div>
+
+<script>
+document.getElementById("cname").innerHTML =
+localStorage.getItem("username");
+
+document.getElementById("cscore").innerHTML =
+"Score: " + localStorage.getItem("score");
+</script>
+
+</body>
+</html>
